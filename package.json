@@ -1,0 +1,44 @@
+{
+  "name": "kinglog-lite",
+  "version": "1.0.3",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc"
+  },
+  "keywords": [
+    "logger",
+    "terminal",
+    "cli",
+    "console",
+    "node-logger",
+    "pretty-logger",
+    "colored-logs",
+    "emoji-logger",
+    "log-formatter",
+    "dev-logger",
+    "lightweight-logger",
+    "kinglog",
+    "kinglog-lite"
+  ],
+  "author": "Er Ravi",
+  "license": "MIT",
+  "description": "kinglog-lite is a lightweight and developer-friendly Node.js logging library that provides clean, readable, and emoji-based terminal logs. It helps developers format console output beautifully for debugging, CLI tools, and everyday development workflows",
+  "homepage": "git+https://github.com/Rktechpro/kinglog-lite#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rktechpro/Kinglog-lite.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Rktechpro/Kinglog-lite.git/issues"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.7",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.8.3"
+  }
+}
